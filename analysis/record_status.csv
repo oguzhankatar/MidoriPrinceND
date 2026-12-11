@@ -1,0 +1,43 @@
+record,script,queues,phase,note
+results_v2/results.jsonl,nd/train.py; nd/train_stream.py,01-06 09 22 26 31,first phase and second phase,includes the configurations that were added after the main results had been seen
+analysis/empirical_n.jsonl,scripts/empirical_n.py,07 10-17 20 22-24 27 31,first phase and second phase,"one record per statistic and setting; the record used for each reported value is listed in analysis/record_index.csv"
+analysis/classical_baselines.jsonl,scripts/classical_baselines.py,07 13 20 21 25 27 30 31,first phase and second phase,Gaussian data complexity of the classical statistics
+analysis/classical_rev.jsonl,scripts/classical_rev.py,27 31 32,second phase,"added after the main results had been seen, before their own runs; activity pattern and combination on Delta_DL exploratory"
+analysis/classical_rev_pilot.jsonl,scripts/classical_rev.py,shell,pilot,not used for any reported value
+analysis/neural_rev.jsonl,scripts/neural_rev.py,27 31,second phase,score calibration and checkpoint selection
+analysis/mixture_keys.json,scripts/mixture_keys.py,27 31,second phase,key-count sensitivity of N_mix
+analysis/perkey_extra.jsonl,scripts/perkey_extra.py,27 31,second phase,96 further keys at six rounds
+analysis/timing_rev.jsonl,scripts/timing_rev.py,29 31,second phase,timing on an unshared GPU
+analysis/liu_diagnostics.json,scripts/liu_diagnostics.py,28 31,second phase,diagnostics of the Delta_L runs
+analysis/zero_cols.jsonl,scripts/zero_cols.py,33 (written afterwards),post hoc,column differences impossible for real pairs
+analysis/avoid_eval.jsonl,scripts/avoid_eval.py,34,post hoc,random pairs that avoid the impossible values
+analysis/prefix_s15.json,scripts/prefix_s15.py,shell,post hoc,exact probability of a single active cell in s15 after the prefix
+analysis/confirm_eval.jsonl,scripts/confirm_eval.py,35,pre-specified,"protocol analysis/confirm_protocol.md, script and queue committed before the run; fresh random streams"
+analysis/mixture_n.json,scripts/mixture_n.py,17 22 28 31,first phase and second phase,records processed in a fixed order (see the script)
+analysis/feature_use.jsonl,scripts/feature_use.py,08 12 14 17 18,first phase,analyses of the networks on Delta_DL exploratory
+analysis/complement2.jsonl,scripts/complement2.py,15-17,first phase,analyses of the networks on Delta_DL exploratory
+analysis/complement2_flex.jsonl,scripts/complement2_flex.py,17,first phase,
+analysis/neural_bigeval.jsonl,scripts/neural_bigeval.py,13 14,first phase,
+analysis/prepend_eval.jsonl,scripts/prepend_eval.py,05 08 10 23-25 30,first phase,six rounds behind the prefix; configurations other than the three pre-declared networks post hoc
+analysis/ntest_validate.jsonl,scripts/ntest_validate.py,05 25 30,first phase,
+analysis/neural_perkey.jsonl,scripts/neural_perkey.py,25 30,first phase,
+analysis/prefix_probability.json,scripts/prefix_probability.py,25 30,first phase,
+analysis/dl_check.jsonl,scripts/dl_check.py,25 30,first phase,
+analysis/dl_check_perkey_r5.json,scripts/dl_check_perkey.py,25 30,first phase,
+analysis/dl_perkey_gpu_r5_validation.json,scripts/dl_perkey_gpu.py,25 30,first phase,
+analysis/dl_perkey_gpu_r6.json,scripts/dl_perkey_gpu.py,25 30,first phase,
+analysis/dl_keybits_flip_r5.json,scripts/dl_keybits.py,07 12 14 25 30,first phase,key-bit screen (six-SE rule)
+analysis/dl_keybits_walsh_r5.json,scripts/dl_keybits.py,07 12 14 25 30,first phase,
+analysis/dl_keybits_nibvals11_r5.json,scripts/dl_keybits.py,07 12 14 25 30,first phase,"2^28 pairs per value of K0[s11]; compared with the exact bias in tests/test_analysis.py"
+analysis/dl_localize_r5.json,scripts/dl_localize.py,25 30,first phase,
+analysis/dl_mechanism_r5.json,scripts/dl_mechanism.py,25 30,first phase,
+analysis/dl_exact_r5.json,scripts/dl_exact.py,25 30,first phase,exact bias per value of K0[s11]
+analysis/dl_readings.json,scripts/dl_readings.py,25 30,first phase,
+analysis/dl_s13_fixed_r6.json,scripts/dl_s13_fixed.py,25 30,first phase,
+analysis/dl_exact_rk3_r5.json,scripts/dl_exact_cell.py,19,first phase,
+analysis/dl_localize_cell_r5.jsonl,scripts/dl_localize_cell.py,19,first phase,
+analysis/cell_analysis_r4.json,scripts/cell_analysis.py,25,exploratory,not used for any reported value
+analysis/repro_queue25.json,scripts/repro_compare.py,30,reproduction check,records of queue 25 rerun at a clean commit
+analysis/invalid_records_2026-12-10.jsonl,,,set aside,"records set aside with the reason stored in each; not used for any reported value"
+probes/bias_midori64.jsonl,scripts/bias_score.py,25 30,first phase,choice of the input differences
+probes/bias_prince.jsonl,scripts/bias_score.py,25 30,first phase,choice of the input differences

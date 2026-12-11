@@ -1,0 +1,12 @@
+MidoriPrinceND data license
+
+Copyright (c) 2026 Oguzhan Katar
+
+The training records, model weights and test scores (results_v2/, results_baseline/, results_midori/,
+results_smoke/), the measurement records (analysis/) and the bias scores (probes/) of this repository are licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+All data were generated from the ciphers by the code of this repository; no external dataset was used.
+The code of this repository is licensed under the MIT License (LICENSE).

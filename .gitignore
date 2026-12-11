@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# written while the pipeline runs
+queue_logs/*
+!queue_logs/m64_r6_stream_from_r5s3_s0.log
+results_new/
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

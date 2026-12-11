@@ -1,0 +1,9 @@
+init val_acc 0.5000
+ep   0 loss 0.69322 val_acc 0.50021
+ep   1 loss 0.69315 val_acc 0.49976
+ep   2 loss 0.69315 val_acc 0.49998
+ep   3 loss 0.69315 val_acc 0.49992
+ep   4 loss 0.69315 val_acc 0.49991
+ep   5 loss 0.69315 val_acc 0.50003
+ep   6 loss 0.69315 val_acc 0.50007
+ep   7 loss 0.69315 val_acc 0.50020

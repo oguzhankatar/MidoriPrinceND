@@ -1,0 +1,8 @@
+{
+ "delta6": "0x50000500000500",
+ "p_single_s15": "5/128",
+ "p_single_s15_float": 0.0390625,
+ "p_delta_a": "1/64",
+ "p_delta_a_float": 0.015625,
+ "git_commit": "ca995d247c3ac007154a2142e48cef1bf21ee013"
+}

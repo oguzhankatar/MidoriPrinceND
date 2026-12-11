@@ -1,0 +1,26 @@
+commit b8226cc4a69befc644de51eae9f209f6e7e730b7  dirty=0  date 2026-12-11T13:08:28Z
+== tests/test_vectors.py
+Speck32_64   expected ['0xa868', '0x42f2'] got ['0xa868', '0x42f2'] -> OK
+Simon32_64   expected ['0xc69b', '0xe9bb'] got ['0xc69b', '0xe9bb'] -> OK
+exit 0
+== tests/test_midori.py
+K=00000000000000000000000000000000 P=0000000000000000 -> 3c9cceda2bbd449a expected 3c9cceda2bbd449a OK
+K=687ded3b3c85b3f35b1009863e2a8cbf P=42c20fd3b586879e -> 66bcdc6270d901cd expected 66bcdc6270d901cd OK
+exit 0
+== tests/test_prince.py
+P=0000000000000000 k0=0000000000000000 k1=0000000000000000 -> 818665aa0d02dfda expected 818665aa0d02dfda OK
+P=ffffffffffffffff k0=0000000000000000 k1=0000000000000000 -> 604ae6ca03c20ada expected 604ae6ca03c20ada OK
+P=0000000000000000 k0=ffffffffffffffff k1=0000000000000000 -> 9fb51935fc3df524 expected 9fb51935fc3df524 OK
+P=0000000000000000 k0=0000000000000000 k1=ffffffffffffffff -> 78a54cbe737bb7ef expected 78a54cbe737bb7ef OK
+P=0123456789abcdef k0=0000000000000000 k1=fedcba9876543210 -> ae25ad3ca8fa9ccf expected ae25ad3ca8fa9ccf OK
+exit 0
+== tests/test_stats.py
+AUC 0.607527 vs brute 0.607527; SE 0.022912 vs brute 0.022912 -> OK
+Wilson [0.509636, 0.511596] -> OK; seed_summary -> OK
+exit 0
+== tests.test_midori_torch
+MidoriTorch equals NumPy Midori64 for rounds 1..16: passed
+exit 0
+== tests.test_prince_torch
+PrinceTorch: all tests passed
+exit 0

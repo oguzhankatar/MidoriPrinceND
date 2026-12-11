@@ -1,0 +1,6 @@
+# Minimal, portable requirements (Linux, Windows; CUDA 12.8 build of PyTorch). The exact Windows environment used for
+# all runs is in requirements-lock-windows.txt (pip) and environment-windows.yml (conda).
+--extra-index-url https://download.pytorch.org/whl/cu128
+numpy==1.26.4
+scipy==1.17.1
+torch==2.11.0+cu128

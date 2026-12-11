@@ -1,0 +1,5 @@
+# Files are stored byte for byte: MANIFEST.sha256 lists the SHA-256 of every file as shipped.
+* -text
+*.pt binary
+*.npz binary
+*.png binary

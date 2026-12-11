@@ -1,0 +1,369 @@
+{
+ "records": [
+  {
+   "log2_N_mix": 10.67138671875,
+   "ci95": [
+    10.65185546875,
+    10.68603515625
+   ],
+   "n_keys": 64,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 5,
+   "statistic": "classical:cols_nb:32",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 10.66162109375,
+   "n_per_class_key": 131072
+  },
+  {
+   "log2_N_mix": 21.65771484375,
+   "ci95": [
+    21.5672607421875,
+    21.76025390625
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "classical:cols_nb:32:prefix",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 21.80908203125,
+   "n_per_class_key": 33554432
+  },
+  {
+   "log2_N_mix": 22.26318359375,
+   "ci95": [
+    22.02392578125,
+    22.531982421875
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:a66377279c9d",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.74169921875,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.36083984375,
+   "ci95": [
+    21.989501953125,
+    22.7735595703125
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:695f9e4712c8",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.92724609375,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.22900390625,
+   "ci95": [
+    22.0018310546875,
+    22.6793212890625
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:5e1da3568d0b",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.81494140625,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 21.22802734375,
+   "ci95": [
+    20.77783203125,
+    21.73193359375
+   ],
+   "n_keys": 128,
+   "boot_infinite": 0,
+   "log2_N_mix_unshrunk": 21.22314453125,
+   "cipher": "midori64",
+   "rounds": 5,
+   "statistic": "dl2",
+   "source": "analysis/dl_check_perkey_r5.json",
+   "note": "per-key eps includes measurement noise (SE 0.00035)"
+  },
+  {
+   "log2_N_mix": Infinity,
+   "ci95": [
+    38.10302734375,
+    38.10302734375
+   ],
+   "n_keys": 32,
+   "boot_infinite": 99,
+   "log2_N_mix_unshrunk": Infinity,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "dl2",
+   "source": "analysis/dl_perkey_gpu_r6.json",
+   "note": "per-key eps includes measurement noise (SE 1.5e-05)"
+  },
+  {
+   "log2_N_mix": 22.38037109375,
+   "ci95": [
+    22.125732421875,
+    22.5831298828125
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:76ba558c9c24",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.87841796875,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 23.18603515625,
+   "ci95": [
+    22.687744140625,
+    23.7882080078125
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:06eecbf436fb",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 24.28466796875,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.41455078125,
+   "ci95": [
+    22.2164306640625,
+    22.6466064453125
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:29f89ab7eb28",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.94189453125,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.12158203125,
+   "ci95": [
+    21.8646240234375,
+    22.380615234375
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:ef3edb9b3034",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.64892578125,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.16552734375,
+   "ci95": [
+    21.7474365234375,
+    22.669677734375
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:8deedaa51bbc",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.79541015625,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.21435546875,
+   "ci95": [
+    21.8525390625,
+    22.625244140625
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:674ca1c053a5",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.73193359375,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 21.87744140625,
+   "ci95": [
+    21.686767578125,
+    22.15625
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:714974201001",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.26318359375,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 21.87255859375,
+   "ci95": [
+    21.7723388671875,
+    22.072998046875
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:939a30ebfd69",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.24365234375,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.73681640625,
+   "ci95": [
+    22.40966796875,
+    23.328369140625
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:6f5d44ddf17e",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 23.81103515625,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.71728515625,
+   "ci95": [
+    22.521728515625,
+    22.8642578125
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:aaa9818aaaea",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 23.26904296875,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.73193359375,
+   "ci95": [
+    22.4508056640625,
+    22.9993896484375
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:a3fff00e4036",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 23.28369140625,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.37548828125,
+   "ci95": [
+    22.1036376953125,
+    22.5938720703125
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:9234e6e393a9",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.80517578125,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.40478515625,
+   "ci95": [
+    22.1162109375,
+    23.0958251953125
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:9be1c5a2628b",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 23.25927734375,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.14111328125,
+   "ci95": [
+    21.774658203125,
+    22.54638671875
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:4d9997d31145",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 22.70751953125,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.52197265625,
+   "ci95": [
+    22.1131591796875,
+    22.9688720703125
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:249d10fa8a98",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 23.13720703125,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.73193359375,
+   "ci95": [
+    22.4217529296875,
+    22.992431640625
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:d2fd32134b14",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 23.26416015625,
+   "n_per_class_key": 16777216
+  },
+  {
+   "log2_N_mix": 22.84912109375,
+   "ci95": [
+    22.4217529296875,
+    23.123046875
+   ],
+   "n_keys": 32,
+   "boot_infinite": 0,
+   "cipher": "midori64",
+   "rounds": 6,
+   "statistic": "neural:15b45b136bca",
+   "source": "empirical_n perkey",
+   "log2_N_mix_unshrunk": 23.48876953125,
+   "n_per_class_key": 16777216
+  }
+ ],
+ "git_commit": "088ccaec0144bac0cb9f69d410a1bc85d0ffea5e",
+ "trial_sums_per_class": 400000,
+ "bootstrap": 100,
+ "shrinkage": true,
+ "shrinkage_in_bootstrap": true
+}

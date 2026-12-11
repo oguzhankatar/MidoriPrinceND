@@ -1,0 +1,822 @@
+{
+ "worktree": "../B1_repro_q25",
+ "worktree_commit": "66e530316b1ed797e5f7565714f09132ad930278",
+ "files": {
+  "probes/bias_midori64.jsonl": {
+   "numeric": 10800,
+   "numeric_equal": 10800,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "probes/bias_prince.jsonl": {
+   "numeric": 1200,
+   "numeric_equal": 1200,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/prefix_probability.json": {
+   "numeric": 7,
+   "numeric_equal": 7,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/dl_check_perkey_r5.json": {
+   "numeric": 146,
+   "numeric_equal": 146,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/dl_perkey_gpu_r6.json": {
+   "numeric": 1074,
+   "numeric_equal": 1074,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/dl_perkey_gpu_r5_validation.json": {
+   "numeric": 1074,
+   "numeric_equal": 1074,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/dl_localize_r5.json": {
+   "numeric": 112,
+   "numeric_equal": 112,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/dl_mechanism_r5.json": {
+   "numeric": 216,
+   "numeric_equal": 216,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/dl_readings.json": {
+   "numeric": 171,
+   "numeric_equal": 171,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/dl_s13_fixed_r6.json": {
+   "numeric": 569,
+   "numeric_equal": 569,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/dl_exact_r5.json": {
+   "numeric": 59,
+   "numeric_equal": 59,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/dl_keybits_flip_r5.json": {
+   "numeric": 268,
+   "numeric_equal": 268,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/dl_keybits_walsh_r5.json": {
+   "numeric": 51,
+   "numeric_equal": 51,
+   "max_abs": 0.0,
+   "max_rel": 0.0,
+   "largest_rel": [],
+   "other_diff": 0,
+   "other_examples": []
+  },
+  "analysis/dl_check.jsonl": {
+   "pairs": [
+    {
+     "new_line": 4,
+     "original_line": 1,
+     "note": "",
+     "numeric": 10,
+     "numeric_equal": 10,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 5,
+     "original_line": 2,
+     "note": "",
+     "numeric": 10,
+     "numeric_equal": 10,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 6,
+     "original_line": 3,
+     "note": "",
+     "numeric": 10,
+     "numeric_equal": 10,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    }
+   ]
+  },
+  "analysis/neural_perkey.jsonl": {
+   "pairs": [
+    {
+     "new_line": 7,
+     "original_line": 1,
+     "note": "",
+     "numeric": 274,
+     "numeric_equal": 274,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 8,
+     "original_line": 2,
+     "note": "",
+     "numeric": 274,
+     "numeric_equal": 274,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 9,
+     "original_line": 3,
+     "note": "",
+     "numeric": 274,
+     "numeric_equal": 274,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 10,
+     "original_line": 4,
+     "note": "",
+     "numeric": 274,
+     "numeric_equal": 274,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 11,
+     "original_line": 5,
+     "note": "",
+     "numeric": 274,
+     "numeric_equal": 274,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 12,
+     "original_line": 6,
+     "note": "",
+     "numeric": 274,
+     "numeric_equal": 274,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    }
+   ]
+  },
+  "analysis/ntest_validate.jsonl": {
+   "pairs": [
+    {
+     "new_line": 6,
+     "original_line": 1,
+     "note": "",
+     "numeric": 21,
+     "numeric_equal": 21,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 7,
+     "original_line": 3,
+     "note": "",
+     "numeric": 21,
+     "numeric_equal": 21,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 8,
+     "original_line": 5,
+     "note": "",
+     "numeric": 21,
+     "numeric_equal": 21,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    }
+   ]
+  },
+  "analysis/prepend_eval.jsonl": {
+   "pairs": [
+    {
+     "new_line": 39,
+     "original_line": 1,
+     "note": "matched on shared fields; absent from the original: data_seed",
+     "numeric": 14,
+     "numeric_equal": 3,
+     "max_abs": 34.12942766125752,
+     "max_rel": 0.026094203434475976,
+     "largest_rel": [
+      {
+       "path": "/mean_llr_real",
+       "original": 0.0019367227344709872,
+       "repro": 0.0018861854974415266
+      },
+      {
+       "path": "/mean_llr_rand",
+       "original": -0.01032404261136207,
+       "repro": -0.010527701344222491
+      },
+      {
+       "path": "/n_gauss",
+       "original": 2652.1924882161807,
+       "repro": 2618.063060554923
+      },
+      {
+       "path": "/mean_diff",
+       "original": 0.012260765345833058,
+       "repro": 0.012413886841664019
+      },
+      {
+       "path": "/sd_rand",
+       "original": 0.18097318208241528,
+       "repro": 0.18261326237507944
+      }
+     ],
+     "other_diff": 2,
+     "other_examples": [
+      {
+       "path": "/data_seed",
+       "original": "<missing>",
+       "repro": "1449602573"
+      },
+      {
+       "path": "/fixed_key_index",
+       "original": "<missing>",
+       "repro": "None"
+      }
+     ]
+    },
+    {
+     "new_line": 40,
+     "original_line": 2,
+     "note": "matched on shared fields; absent from the original: data_seed",
+     "numeric": 14,
+     "numeric_equal": 3,
+     "max_abs": 977268.3631114438,
+     "max_rel": 0.20944786002925772,
+     "largest_rel": [
+      {
+       "path": "/n_gauss",
+       "original": 3688658.3404363003,
+       "repro": 4665926.703547744
+      },
+      {
+       "path": "/mean_diff_z",
+       "original": 28.06434748703261,
+       "repro": 24.953315661238214
+      },
+      {
+       "path": "/log2_n_gauss_se",
+       "original": 0.10281336785439776,
+       "repro": 0.11563153053283462
+      },
+      {
+       "path": "/mean_diff",
+       "original": 0.0004370945724027596,
+       "repro": 0.00038878605403302666
+      },
+      {
+       "path": "/log2_n_gauss",
+       "original": 21.814664735861573,
+       "repro": 22.153732213710423
+      }
+     ],
+     "other_diff": 2,
+     "other_examples": [
+      {
+       "path": "/data_seed",
+       "original": "<missing>",
+       "repro": "709121028"
+      },
+      {
+       "path": "/fixed_key_index",
+       "original": "<missing>",
+       "repro": "None"
+      }
+     ]
+    },
+    {
+     "new_line": 41,
+     "original_line": 3,
+     "note": "matched on shared fields; absent from the original: data_seed",
+     "numeric": 14,
+     "numeric_equal": 3,
+     "max_abs": 367709456.8412982,
+     "max_rel": 0.8719627949621991,
+     "largest_rel": [
+      {
+       "path": "/n_gauss",
+       "original": 53993692.61158528,
+       "repro": 421703149.4528835
+      },
+      {
+       "path": "/mean_diff",
+       "original": 0.00011521714664461911,
+       "repro": 4.112977352805844e-05
+      },
+      {
+       "path": "/log2_n_gauss_se",
+       "original": 0.7866835818694996,
+       "repro": 2.1985122651825058
+      },
+      {
+       "path": "/mean_diff_z",
+       "original": 3.6677898818238903,
+       "repro": 1.312428466956222
+      },
+      {
+       "path": "/log2_n_gauss",
+       "original": 25.686287549830922,
+       "repro": 28.65165255539721
+      }
+     ],
+     "other_diff": 2,
+     "other_examples": [
+      {
+       "path": "/data_seed",
+       "original": "<missing>",
+       "repro": "418528546"
+      },
+      {
+       "path": "/fixed_key_index",
+       "original": "<missing>",
+       "repro": "None"
+      }
+     ]
+    },
+    {
+     "new_line": 42,
+     "original_line": 4,
+     "note": "matched on shared fields; absent from the original: data_seed",
+     "numeric": 14,
+     "numeric_equal": 3,
+     "max_abs": 44857.077677831985,
+     "max_rel": 0.009056653980427607,
+     "largest_rel": [
+      {
+       "path": "/n_gauss",
+       "original": 4952941.536109572,
+       "repro": 4908084.45843174
+      },
+      {
+       "path": "/mean_diff",
+       "original": 0.00031569277522037423,
+       "repro": 0.0003171865530099908
+      },
+      {
+       "path": "/mean_diff_z",
+       "original": 17.125863852034186,
+       "repro": 17.20390600505375
+      },
+      {
+       "path": "/log2_n_gauss_se",
+       "original": 0.1684814329196716,
+       "repro": 0.1677171498687755
+      },
+      {
+       "path": "/mean_llr_real",
+       "original": -0.005226095827210079,
+       "repro": -0.00521778652754022
+      }
+     ],
+     "other_diff": 2,
+     "other_examples": [
+      {
+       "path": "/data_seed",
+       "original": "<missing>",
+       "repro": "2847932433"
+      },
+      {
+       "path": "/fixed_key_index",
+       "original": "<missing>",
+       "repro": "None"
+      }
+     ]
+    },
+    {
+     "new_line": 43,
+     "original_line": 5,
+     "note": "matched on shared fields; absent from the original: data_seed",
+     "numeric": 14,
+     "numeric_equal": 3,
+     "max_abs": 165111.03651424218,
+     "max_rel": 0.0356330199322545,
+     "largest_rel": [
+      {
+       "path": "/n_gauss",
+       "original": 4633652.629728025,
+       "repro": 4468541.593213783
+      },
+      {
+       "path": "/log2_n_gauss_se",
+       "original": 0.1629601752797781,
+       "repro": 0.16003140438222394
+      },
+      {
+       "path": "/mean_diff_z",
+       "original": 17.70610565939897,
+       "repro": 18.03014910052512
+      },
+      {
+       "path": "/mean_diff",
+       "original": 0.00032557497343843524,
+       "repro": 0.0003312384171774811
+      },
+      {
+       "path": "/log2_n_gauss",
+       "original": 22.143718463299663,
+       "repro": 22.091372622309954
+      }
+     ],
+     "other_diff": 2,
+     "other_examples": [
+      {
+       "path": "/data_seed",
+       "original": "<missing>",
+       "repro": "2493939611"
+      },
+      {
+       "path": "/fixed_key_index",
+       "original": "<missing>",
+       "repro": "None"
+      }
+     ]
+    },
+    {
+     "new_line": 44,
+     "original_line": 6,
+     "note": "matched on shared fields; absent from the original: data_seed",
+     "numeric": 14,
+     "numeric_equal": 3,
+     "max_abs": 400554.97352722567,
+     "max_rel": 0.0725252330750045,
+     "largest_rel": [
+      {
+       "path": "/n_gauss",
+       "original": 5122418.983867407,
+       "repro": 5522973.9573946325
+      },
+      {
+       "path": "/log2_n_gauss_se",
+       "original": 0.17134265099338,
+       "repro": 0.17791558304003569
+      },
+      {
+       "path": "/mean_diff_z",
+       "original": 16.83988233548112,
+       "repro": 16.217747948073995
+      },
+      {
+       "path": "/mean_diff",
+       "original": 0.0003853429246298149,
+       "repro": 0.00037121616306954545
+      },
+      {
+       "path": "/log2_n_gauss",
+       "original": 22.28839383108934,
+       "repro": 22.39701389397628
+      }
+     ],
+     "other_diff": 2,
+     "other_examples": [
+      {
+       "path": "/data_seed",
+       "original": "<missing>",
+       "repro": "3665861369"
+      },
+      {
+       "path": "/fixed_key_index",
+       "original": "<missing>",
+       "repro": "None"
+      }
+     ]
+    },
+    {
+     "new_line": 45,
+     "original_line": 7,
+     "note": "matched on shared fields; absent from the original: data_seed",
+     "numeric": 12,
+     "numeric_equal": 3,
+     "max_abs": Infinity,
+     "max_rel": 1.6170476638696096,
+     "largest_rel": [
+      {
+       "path": "/mean_diff_z",
+       "original": 1.0207822692186639,
+       "repro": -1.6543005167820697
+      },
+      {
+       "path": "/mean_diff",
+       "original": 1.6000968263778573e-05,
+       "repro": -2.5970306896747758e-05
+      },
+      {
+       "path": "/mean_llr_real",
+       "original": -0.010439660616305482,
+       "repro": -0.01047767430392413
+      },
+      {
+       "path": "/sd_real",
+       "original": 0.18159172586886335,
+       "repro": 0.18210689413472428
+      },
+      {
+       "path": "/mean_diff_se",
+       "original": 1.5675201995844007e-05,
+       "repro": 1.56986633524512e-05
+      }
+     ],
+     "other_diff": 4,
+     "other_examples": [
+      {
+       "path": "/data_seed",
+       "original": "<missing>",
+       "repro": "4031184272"
+      },
+      {
+       "path": "/fixed_key_index",
+       "original": "<missing>",
+       "repro": "None"
+      },
+      {
+       "path": "/log2_n_gauss",
+       "original": "31.376783343234223",
+       "repro": "None"
+      },
+      {
+       "path": "/log2_n_gauss_se",
+       "original": "2.8266459643607327",
+       "repro": "None"
+      }
+     ]
+    },
+    {
+     "new_line": 46,
+     "original_line": 8,
+     "note": "",
+     "numeric": 16,
+     "numeric_equal": 16,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 47,
+     "original_line": 9,
+     "note": "",
+     "numeric": 16,
+     "numeric_equal": 16,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 48,
+     "original_line": 10,
+     "note": "",
+     "numeric": 16,
+     "numeric_equal": 16,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 49,
+     "original_line": 11,
+     "note": "",
+     "numeric": 16,
+     "numeric_equal": 16,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 50,
+     "original_line": 12,
+     "note": "",
+     "numeric": 16,
+     "numeric_equal": 16,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 51,
+     "original_line": 13,
+     "note": "",
+     "numeric": 16,
+     "numeric_equal": 16,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 52,
+     "original_line": 14,
+     "note": "",
+     "numeric": 16,
+     "numeric_equal": 16,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    },
+    {
+     "new_line": 53,
+     "original_line": 15,
+     "note": "",
+     "numeric": 16,
+     "numeric_equal": 16,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    }
+   ]
+  },
+  "analysis/classical_baselines.jsonl": {
+   "pairs": [
+    {
+     "new_line": 15,
+     "original_line": 1,
+     "note": "matched on shared fields; absent from the original: cipher",
+     "numeric": 61,
+     "numeric_equal": 61,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 1,
+     "other_examples": [
+      {
+       "path": "/cipher",
+       "original": "<missing>",
+       "repro": "midori64"
+      }
+     ]
+    },
+    {
+     "new_line": 16,
+     "original_line": 2,
+     "note": "matched on shared fields; absent from the original: cipher",
+     "numeric": 61,
+     "numeric_equal": 61,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 1,
+     "other_examples": [
+      {
+       "path": "/cipher",
+       "original": "<missing>",
+       "repro": "midori64"
+      }
+     ]
+    },
+    {
+     "new_line": 17,
+     "original_line": 3,
+     "note": "matched on shared fields; absent from the original: cipher",
+     "numeric": 61,
+     "numeric_equal": 61,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 1,
+     "other_examples": [
+      {
+       "path": "/cipher",
+       "original": "<missing>",
+       "repro": "midori64"
+      }
+     ]
+    },
+    {
+     "new_line": 18,
+     "original_line": 10,
+     "note": "",
+     "numeric": 61,
+     "numeric_equal": 61,
+     "max_abs": 0.0,
+     "max_rel": 0.0,
+     "largest_rel": [],
+     "other_diff": 0,
+     "other_examples": []
+    }
+   ]
+  }
+ },
+ "speck": {
+  "5": {
+   "repro_acc": 0.927357,
+   "original_acc": [
+    0.927195
+   ]
+  },
+  "6": {
+   "repro_acc": 0.786578,
+   "original_acc": [
+    0.787201
+   ]
+  },
+  "7": {
+   "repro_acc": 0.613957,
+   "original_acc": [
+    0.614924
+   ]
+  }
+ }
+}

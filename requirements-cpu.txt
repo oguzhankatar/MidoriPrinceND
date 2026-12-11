@@ -1,0 +1,6 @@
+# CPU-only install, enough for reproduce_smoke.sh and examples/ (the measurements need a CUDA GPU for practical
+# run times; for them use requirements.txt).
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==1.26.4
+scipy==1.17.1
+torch==2.11.0

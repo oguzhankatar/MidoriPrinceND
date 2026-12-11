@@ -1,0 +1,31 @@
+| Delta | tag | input | depth | epochs | seed | best val. acc. (epoch) | train loss first / last / min | z (test) | test AUC | outcome |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Delta_L | liu_delta | pair | 10 | 20 | 0 | 0.5002 (2) | 0.6934 / 0.6931 / 0.6931 | -0.72 | 0.4995 | constant |
+| Delta_L | liu_delta | pair | 10 | 20 | 1 | 0.5001 (3) | 0.6933 / 0.6931 / 0.6931 | 1.99 | 0.5014 | constant |
+| Delta_L | liu_delta | pair | 10 | 20 | 2 | 0.5003 (0) | 0.6933 / 0.6931 / 0.6931 | 0.44 | 0.5002 | chance |
+| Delta_L | liu_delta | pair | 10 | 20 | 3 | 0.5009 (0) | 0.6933 / 0.6931 / 0.6931 | 2.52 | 0.5011 | chance |
+| Delta_L | liu_delta | pair | 10 | 20 | 4 | 0.5001 (1) | 0.6933 / 0.6931 / 0.6931 | 0.75 | 0.5000 | constant |
+| Delta_L | liu_delta_confirm | pair | 10 | 20 | 5 | 0.5014 (0) | 0.6934 / 0.6931 / 0.6931 | -0.56 | 0.4996 | chance |
+| Delta_L | liu_delta_confirm | pair | 10 | 20 | 6 | 0.5010 (1) | 0.6933 / 0.6931 / 0.6931 | -0.25 | 0.5002 | chance |
+| Delta_L | liu_delta_confirm | pair | 10 | 20 | 7 | 0.5002 (4) | 0.6934 / 0.6931 / 0.6931 | -0.51 | 0.4995 | constant |
+| Delta_L | liu_delta_confirm | pair | 10 | 20 | 8 | 0.5001 (0) | 0.6933 / 0.6931 / 0.6931 | 0.37 | 0.5006 | chance |
+| Delta_L | liu_delta_confirm | pair | 10 | 20 | 9 | 0.5009 (2) | 0.6934 / 0.6931 / 0.6931 | 2.06 | 0.5007 | chance |
+| Delta_L | liu_delta_diff | diff | 10 | 20 | 0 | 0.5007 (0) | 0.6933 / 0.6931 / 0.6931 | 2.65 | 0.5014 | chance |
+| Delta_L | liu_delta_diff | diff | 10 | 20 | 1 | 0.5124 (17) | 0.6934 / 0.6918 / 0.6918 | 38.63 | 0.5195 | learned |
+| Delta_L | liu_delta_diff | diff | 10 | 20 | 2 | 0.5125 (19) | 0.6933 / 0.6918 / 0.6918 | 39.59 | 0.5192 | learned |
+| Delta_L | opt_dl_depth1 | pair | 1 | 20 | 0 | 0.5003 (0) | 0.6934 / 0.6931 / 0.6931 | -1.32 | 0.4992 | chance |
+| Delta_L | opt_dl_depth1 | pair | 1 | 20 | 1 | 0.5003 (1) | 0.6934 / 0.6931 / 0.6931 | -0.18 | 0.4999 | chance |
+| Delta_L | opt_dl_depth1 | pair | 1 | 20 | 2 | 0.5000 (2) | 0.6934 / 0.6931 / 0.6931 | 0.05 | 0.5000 | constant |
+| Delta_L | opt_dl_stream40 | pair | 10 | 40 | 0 | 0.5002 (3) | 0.6933 / 0.6931 / 0.6931 | 0.26 | 0.4997 | constant |
+| Delta_L | opt_dl_stream40 | pair | 10 | 40 | 1 | 0.5006 (0) | 0.6933 / 0.6931 / 0.6931 | 0.84 | 0.5005 | chance |
+| Delta_L | opt_dl_stream40 | pair | 10 | 40 | 2 | 0.5002 (2) | 0.6933 / 0.6931 / 0.6931 | -1.13 | 0.4995 | chance |
+| Delta_A | main | pair | 10 | 20 | 0 | 0.5109 (17) | 0.6933 / 0.6916 / 0.6916 | 41.74 | 0.5183 | learned |
+| Delta_A | main | pair | 10 | 20 | 1 | 0.5002 (3) | 0.6933 / 0.6931 / 0.6931 | -1.22 | 0.4998 | constant |
+| Delta_A | main | pair | 10 | 20 | 2 | 0.5114 (9) | 0.6933 / 0.6915 / 0.6915 | 43.63 | 0.5178 | learned |
+| Delta_A | main | pair | 10 | 20 | 3 | 0.5124 (17) | 0.6933 / 0.6913 / 0.6913 | 44.88 | 0.5196 | learned |
+| Delta_A | main | pair | 10 | 20 | 4 | 0.5104 (16) | 0.6934 / 0.6918 / 0.6918 | 38.00 | 0.5175 | learned |
+| Delta_A | main | pair | 10 | 20 | 5 | 0.5095 (19) | 0.6934 / 0.6919 / 0.6919 | 39.66 | 0.5165 | learned |
+| Delta_A | main | pair | 10 | 20 | 6 | 0.5116 (17) | 0.6933 / 0.6917 / 0.6917 | 41.08 | 0.5177 | learned |
+| Delta_A | main | pair | 10 | 20 | 7 | 0.5079 (18) | 0.6934 / 0.6924 / 0.6924 | 33.84 | 0.5126 | learned |
+| Delta_A | main | pair | 10 | 20 | 8 | 0.5092 (9) | 0.6933 / 0.6918 / 0.6918 | 38.78 | 0.5163 | learned |
+| Delta_A | main | pair | 10 | 20 | 9 | 0.5112 (19) | 0.6934 / 0.6917 / 0.6917 | 39.93 | 0.5173 | learned |

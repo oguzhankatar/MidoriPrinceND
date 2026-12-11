@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or these records, please cite them as below."
+title: "MidoriPrinceND: neural, output-difference and differential-linear distinguishers for round-reduced Midori64 and PRINCE at equal offline data"
+type: software
+version: 1.0.0
+date-released: 2026-12-11
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/oguzhankatar/MidoriPrinceND"
+keywords:
+  - neural distinguisher
+  - differential cryptanalysis
+  - differential-linear cryptanalysis
+  - lightweight block cipher
+  - Midori64
+  - PRINCE
+  - data complexity
+authors:
+  - family-names: Katar
+    given-names: Oguzhan
+    orcid: "https://orcid.org/0000-0002-5628-3543"
+    affiliation: "Department of Software Engineering, Faculty of Technology, Firat University, Elazig, Türkiye"
+    email: okatar@firat.edu.tr
